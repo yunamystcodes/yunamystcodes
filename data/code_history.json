@@ -379,6 +379,16 @@
     ],
     "status": "expired"
   },
+  "DECSW2026Y5P": {
+    "code": "DECSW2026Y5P",
+    "last_seen": "2026-11-30T22:30:19.289012+00:00",
+    "missing_runs": 0,
+    "reward": "11/30/2026 03:03 PM UTC | x 100 x 100 x 1 x 1 x 1 | 15 0",
+    "sources": [
+      "SWGT"
+    ],
+    "status": "active"
+  },
   "DEVNOTE2025DSCOLLAB": {
     "code": "DEVNOTE2025DSCOLLAB",
     "expired_at": "2026-09-06T16:29:34.934516+00:00",
@@ -728,14 +738,15 @@
   },
   "NOVSW2026T3V": {
     "code": "NOVSW2026T3V",
+    "expired_at": "2026-11-30T22:30:19.289012+00:00",
     "last_seen": "2026-11-30T08:19:16.114668+00:00",
-    "missing_runs": 0,
+    "missing_runs": 1,
     "reward": "10/31/2026 03:02 PM UTC | x 300,000 x 3 | 211 20",
     "sources": [
       "SWGT",
       "SWQuery"
     ],
-    "status": "active"
+    "status": "expired"
   },
   "OCTSW2026O7J": {
     "code": "OCTSW2026O7J",
