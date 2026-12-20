@@ -381,7 +381,7 @@
   },
   "DEC26REWARDS": {
     "code": "DEC26REWARDS",
-    "last_seen": "2026-12-20T13:17:02.782278+00:00",
+    "last_seen": "2026-12-20T18:19:52.321904+00:00",
     "missing_runs": 0,
     "reward": "12/11/2026 07:10 AM UTC | x 200 x 5 x 1 | 86 12",
     "sources": [
@@ -391,7 +391,7 @@
   },
   "DECSW2026Y5P": {
     "code": "DECSW2026Y5P",
-    "last_seen": "2026-12-20T13:17:02.782278+00:00",
+    "last_seen": "2026-12-20T18:19:52.321904+00:00",
     "missing_runs": 0,
     "reward": "11/30/2026 03:03 PM UTC | x 100 x 100 x 1 x 1 x 1 | 139 19",
     "sources": [
@@ -1187,13 +1187,14 @@
   },
   "THANKU26SEEYOU27": {
     "code": "THANKU26SEEYOU27",
+    "expired_at": "2026-12-20T18:19:52.321904+00:00",
     "last_seen": "2026-12-20T13:17:02.782278+00:00",
-    "missing_runs": 0,
+    "missing_runs": 1,
     "reward": "12/19/2026 10:13 AM UTC | x 100 x 5 | 35 1",
     "sources": [
       "SWGT"
     ],
-    "status": "active"
+    "status": "expired"
   },
   "TOURNEY10SEP2026PUN": {
     "code": "TOURNEY10SEP2026PUN",
@@ -1264,13 +1265,14 @@
   },
   "WELCOMEBACKLTS39": {
     "code": "WELCOMEBACKLTS39",
+    "expired_at": "2026-12-20T18:19:52.321904+00:00",
     "last_seen": "2026-12-20T13:17:02.782278+00:00",
-    "missing_runs": 0,
+    "missing_runs": 1,
     "reward": "12/19/2026 09:43 AM UTC | x 5 | 37 2",
     "sources": [
       "SWGT"
     ],
-    "status": "active"
+    "status": "expired"
   },
   "XI4NHUANYINGN1": {
     "code": "XI4NHUANYINGN1",
