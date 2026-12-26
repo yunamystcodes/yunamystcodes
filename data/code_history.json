@@ -381,9 +381,9 @@
   },
   "DEC26REWARDS": {
     "code": "DEC26REWARDS",
-    "last_seen": "2026-12-26T02:58:12.306475+00:00",
+    "last_seen": "2026-12-26T09:54:47.458015+00:00",
     "missing_runs": 0,
-    "reward": "12/11/2026 07:10 AM UTC | x 200 x 5 x 1 | 104 16",
+    "reward": "12/11/2026 07:10 AM UTC | x 200 x 5 x 1 | 104 17",
     "sources": [
       "SWGT"
     ],
@@ -391,7 +391,7 @@
   },
   "DECSW2026Y5P": {
     "code": "DECSW2026Y5P",
-    "last_seen": "2026-12-26T02:58:12.306475+00:00",
+    "last_seen": "2026-12-26T09:54:47.458015+00:00",
     "missing_runs": 0,
     "reward": "11/30/2026 03:03 PM UTC | x 100 x 100 x 1 x 1 x 1 | 156 21",
     "sources": [
