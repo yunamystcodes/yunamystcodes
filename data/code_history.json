@@ -381,9 +381,9 @@
   },
   "DEC26REWARDS": {
     "code": "DEC26REWARDS",
-    "last_seen": "2026-12-29T01:52:14.267994+00:00",
+    "last_seen": "2026-12-29T09:30:58.348153+00:00",
     "missing_runs": 0,
-    "reward": "12/11/2026 07:10 AM UTC | x 200 x 5 x 1 | 117 18",
+    "reward": "12/11/2026 07:10 AM UTC | x 200 x 5 x 1 | 120 18",
     "sources": [
       "SWGT"
     ],
@@ -391,9 +391,9 @@
   },
   "DECSW2026Y5P": {
     "code": "DECSW2026Y5P",
-    "last_seen": "2026-12-29T01:52:14.267994+00:00",
+    "last_seen": "2026-12-29T09:30:58.348153+00:00",
     "missing_runs": 0,
-    "reward": "11/30/2026 03:03 PM UTC | x 100 x 100 x 1 x 1 x 1 | 166 21",
+    "reward": "11/30/2026 03:03 PM UTC | x 100 x 100 x 1 x 1 x 1 | 168 21",
     "sources": [
       "SWGT"
     ],
@@ -918,9 +918,9 @@
   },
   "SMILES27SUMN": {
     "code": "SMILES27SUMN",
-    "last_seen": "2026-12-29T01:52:14.267994+00:00",
+    "last_seen": "2026-12-29T09:30:58.348153+00:00",
     "missing_runs": 0,
-    "reward": "12/28/2026 03:25 AM UTC | x 5 | 35 3",
+    "reward": "12/28/2026 03:25 AM UTC | x 5 | 38 4",
     "sources": [
       "SWGT"
     ],
