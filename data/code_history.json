@@ -381,23 +381,25 @@
   },
   "DEC26REWARDS": {
     "code": "DEC26REWARDS",
+    "expired_at": "2027-01-01T00:31:36.987761+00:00",
     "last_seen": "2026-12-31T10:50:37.108342+00:00",
-    "missing_runs": 0,
+    "missing_runs": 1,
     "reward": "12/11/2026 07:10 AM UTC | x 200 x 5 x 1 | 130 18",
     "sources": [
       "SWGT"
     ],
-    "status": "active"
+    "status": "expired"
   },
   "DECSW2026Y5P": {
     "code": "DECSW2026Y5P",
+    "expired_at": "2027-01-01T00:31:36.987761+00:00",
     "last_seen": "2026-12-31T10:50:37.108342+00:00",
-    "missing_runs": 0,
+    "missing_runs": 1,
     "reward": "11/30/2026 03:03 PM UTC | x 100 x 100 x 1 x 1 x 1 | 175 21",
     "sources": [
       "SWGT"
     ],
-    "status": "active"
+    "status": "expired"
   },
   "DEVNOTE2025DSCOLLAB": {
     "code": "DEVNOTE2025DSCOLLAB",
@@ -918,13 +920,14 @@
   },
   "SMILES27SUMN": {
     "code": "SMILES27SUMN",
+    "expired_at": "2027-01-01T00:31:36.987761+00:00",
     "last_seen": "2026-12-31T10:50:37.108342+00:00",
-    "missing_runs": 0,
+    "missing_runs": 1,
     "reward": "12/28/2026 03:25 AM UTC | x 5 | 52 8",
     "sources": [
       "SWGT"
     ],
-    "status": "active"
+    "status": "expired"
   },
   "ST4RS381D": {
     "code": "ST4RS381D",
@@ -948,6 +951,16 @@
       "LevelGeeks"
     ],
     "status": "expired"
+  },
+  "SW1AQJAN2027": {
+    "code": "SW1AQJAN2027",
+    "last_seen": "2027-01-01T00:31:36.987761+00:00",
+    "missing_runs": 0,
+    "reward": "12/31/2026 11:11 PM UTC | x 100 x 1 x 1 x 1 | 2 0",
+    "sources": [
+      "SWGT"
+    ],
+    "status": "active"
   },
   "SW2025AUGR5Q": {
     "code": "SW2025AUGR5Q",
