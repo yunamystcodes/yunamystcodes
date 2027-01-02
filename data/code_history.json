@@ -954,9 +954,9 @@
   },
   "SW1AQJAN2027": {
     "code": "SW1AQJAN2027",
-    "last_seen": "2027-01-01T22:44:23.884169+00:00",
+    "last_seen": "2027-01-02T03:27:57.923866+00:00",
     "missing_runs": 0,
-    "reward": "12/31/2026 11:11 PM UTC | x 100 x 1 x 1 x 1 | 21 0",
+    "reward": "12/31/2026 11:11 PM UTC | x 100 x 1 x 1 x 1 | 25 0",
     "sources": [
       "SWGT"
     ],
